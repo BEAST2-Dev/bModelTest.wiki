@@ -20,6 +20,14 @@ Select the BEAST Model Test model for the bModelTest model.
 
 ## Analysis strategy
 
+There are two ways you can use bModelTest
+
+* by model selection: first run an analysis with bModelTest and select the model that has most posterior support. Run the final analysis with the site model (say HKY + 4G + estimated frequencies) that has most posterior support.
+
+* by model averaging: you just run the analysis with bModelTest as site model and the BEAST analysis averages over all models, and use this as you analysis.
+
+The latter is recommended, and requires fewer computational effort.
+
 ## Post processing
 
 To analyse the results of a BEAST run with bModelTest, you can start Tracer and find the following items:
@@ -59,6 +67,15 @@ and after a while, your web-browser should show a new page (one for each partiti
 ![bModelTest analyser](https://raw.githubusercontent.com/BEAST2-Dev/bModelTest/master/doc/tutorial/bModelTest.png)
 
 
+## Trouble shooting
+
+### The bModelTestAnalyser graphic does not show in the browser
+
+You can uncheck the "Use Browser for Visualisation" flag in the bModelTestAnalyser dialog and a stand alone window pops up with the graphic.
+
+### Low ESSs in Tracer
+
+When you see low ESSs in Tracer usually this means you need to run the analysis longer. However, with bModelTest some parameters are not sampled very often, for example when there is a lot of support for HKY and almost nothing for GTR the sixth rate parameter is hardly ever sampled and ESSs will be low and may require excessively long MCMC runs to get ESSs of 200 or over.
 
 ## More info
 
