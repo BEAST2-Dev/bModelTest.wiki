@@ -69,6 +69,8 @@ and after a while, your web-browser should show a new page (one for each partiti
 
 ## Trouble shooting
 
+For problems with low ESSs and setting up, see [the trouble shooting page](https://github.com/BEAST2-Dev/bModelTest/wiki/Trouble-shooting).
+
 ## More info
 
 If you have questions, please use the BEAST users mailing list ([in google groups](https://groups.google.com/forum/#!forum/beast-users) or [mark mail](http://markmail.org/search/?q=beast#query:beast%20list%3Acom.googlegroups.beast-users+page:1+state:facets)).
