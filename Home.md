@@ -73,9 +73,17 @@ and after a while, your web-browser should show a new page (one for each partiti
 
 You can uncheck the "Use Browser for Visualisation" flag in the bModelTestAnalyser dialog and a stand alone window pops up with the graphic.
 
-### Low ESSs in Tracer
+### Low ESSs in Tracer (general)
 
 When you see low ESSs in Tracer usually this means you need to run the analysis longer. However, with bModelTest some parameters are not sampled very often, for example when there is a lot of support for HKY and almost nothing for GTR the sixth rate parameter is hardly ever sampled and ESSs will be low and may require excessively long MCMC runs to get ESSs of 200 or over.
+
+### Low ESSs for BMT_rate.XYZ6
+
+The sixth rate is only sampled when the GTR model is used — all other substitution models use fewer parameters. So if the data does not support the GTR model, the sixth rate parameter will be sampled very infrequently, resulting in low ESS values of the sixth rate parameter. A better indicator of mixing is to have a look at the log entries for the realised rates: rateAC, rateAG, rateAT, rateCG, rateCT, and rateGT for each partition. These all should have good ESS values, even though the sixth rate parameter does not.
+
+### Low ESSs for hasEqualFreqs
+
+If only the hasEqualFreqs parameter has low ESS, you might want to increase the weight of the BitFlipOperator that operates on this parameter. By default, the weight is just 0.1, so increasing to 1.0 should help. You can edit the weight in BEAUti by first choosing the Show/Operators menu, and in the Operators panel set the weight for the operator with BMT_FreqsFlipOperator.s.s:XYZ. Alternatively, you can edit the weight in the XML on the element with id=“BMT_FreqsFlipOperator.s:XYZ”.
 
 ## More info
 
