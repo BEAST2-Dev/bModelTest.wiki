@@ -2,7 +2,15 @@
 
 ### The bModelTestAnalyser graphic does not show in the browser
 
-You can uncheck the "Use Browser for Visualisation" flag in the bModelTestAnalyser dialog and a stand alone window pops up with the graphic.
+## Chrome is not supported
+
+If you have Chrome as your browser, you can uncheck the "Use Browser for Visualisation" flag in the bModelTestAnalyser dialog and a stand alone window pops up with the graphic.
+
+## Still not working...
+
+On Ubuntu, make sure JavaFX is installed:
+
+    sudo apt-get install openjfx
 
 ### Low ESSs in Tracer (general)
 
