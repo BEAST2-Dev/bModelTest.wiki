@@ -22,4 +22,8 @@ The sixth rate is only sampled when the GTR model is used — all other substitu
 
 ### Low ESSs for hasEqualFreqs
 
-If only the hasEqualFreqs parameter has low ESS, you might want to increase the weight of the BitFlipOperator and DeltaExchangeOperator that operates on this parameter. By default, the weight is just 0.1, so increasing to 1.0 should help. You can edit the weight in BEAUti by first choosing the Show/Operators menu, and in the Operators panel set the weight for the operator with BMT_FreqsFlipOperator.s:XYZ and BMT_FrequenciesExchanger.s:XYZ. Alternatively, you can edit the weight in the XML on the element with id=“BMT_FreqsFlipOperator.s:XYZ” and id="BMT_FrequenciesExchanger.s:XYZ".
+If only the hasEqualFreqs parameter has low ESS, you might want to increase the weight of the BitFlipOperator and DeltaExchangeOperator that operates on this parameter. By default, the weight is just 0.1, so increasing to 1.0 should help. Since changing frequencies is quite expensive (it requires recalculation of the likelihood of the complete tree) such low weight it usually the most efficient way to run the chain, but in the case where there is considerable support for both equal and unequal frequencies, the weight of the operators needs to be increased by a lot (perhaps even to 30 or more) to guarantee mixing.
+
+You can edit the weight in BEAUti by first choosing the Show/Operators menu, and in the Operators panel set the weight for the operator with BMT_FreqsFlipOperator.s:XYZ and BMT_FrequenciesExchanger.s:XYZ. Alternatively, you can edit the weight in the XML on the element with id=“BMT_FreqsFlipOperator.s:XYZ” and id="BMT_FrequenciesExchanger.s:XYZ".
+
+The alternative to tuning the operator weights is to use empirical frequencies for those partitions that have low ESSs, which should give almost identical results.
