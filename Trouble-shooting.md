@@ -27,3 +27,15 @@ If only the hasEqualFreqs parameter has low ESS, you might want to increase the 
 You can edit the weight in BEAUti by first choosing the Show/Operators menu, and in the Operators panel set the weight for the operator with BMT_FreqsFlipOperator.s:XYZ and BMT_FrequenciesExchanger.s:XYZ. Alternatively, you can edit the weight in the XML on the element with id=“BMT_FreqsFlipOperator.s:XYZ” and id="BMT_FrequenciesExchanger.s:XYZ".
 
 The alternative to tuning the operator weights is to use empirical frequencies for those partitions that have low ESSs, which should give almost identical results.
+
+
+### No ESS at all!
+
+When a parameter gets stuck at a value, the ESS cannot be calculate and Tracer reports and ESS of "-". This typically happens with indicator variables such as _hasEqualFreqs_, _hasInvariableSites_ and _hasGammaRates_, and is completely harmless.
+
+The _hasEqualFreqs_ flags being stuck at 0 is not uncommon, as it means there is no support for the equal frequencies for all your partitions.
+
+Likewise, _hasInvariableSites_ being stuck at 1 means there is strong support for a proportion invariable sites, which happens when there are many invariable sites in an alignment.
+
+And _hasGammaRates_ being stuck at 1 means the data strongly supports gamma rate heterogeneity over not have rate heterogeneity.
+
