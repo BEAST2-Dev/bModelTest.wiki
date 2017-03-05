@@ -20,13 +20,7 @@ Select the BEAST Model Test model for the bModelTest model.
 
 ## Analysis strategy
 
-There are two ways you can use bModelTest
-
-* by model selection: first run an analysis with bModelTest and select the model that has most posterior support. Run the final analysis with the site model (say HKY + 4G + estimated frequencies) that has most posterior support.
-
-* by model averaging: you just run the analysis with bModelTest as site model and the BEAST analysis averages over all models, and use this as you analysis.
-
-The latter is recommended, and requires fewer computational effort.
+See [How to use bModelTest](https://github.com/BEAST2-Dev/bModelTest/wiki/How-to-use-bModelTest).
 
 ## Post processing
 
