@@ -8,7 +8,7 @@ The latter is recommended, since it averages out uncertainty over models, and if
 
 ## Setting up a (non-standard) substitution model in BEAUti
 
-Some, but not all of the 201 reversible models, are supported by BEAUti. If the model you want is supported (e.g. HKY, TN93, GTR) just select it from the drop down box in the site model panel.
+Some, but not all of the 203 reversible models, are supported by BEAUti. If the model you want is supported (e.g. HKY, TN93, GTR) just select it from the drop down box in the site model panel.
 
 If it is not supported, e.g. TPM2 (model 121323), select GTR as substitution model. Then, select the menu Mode/Allow parameter linking and a link icon appears next to the rates of GTR. If you click the icon, a list of parameters pops up that you can link with. To create a TPM2 model, you just link AC with AT, CG with GT and AG with CT. By default, CT is fixed at 1, so linking AG with CT causes AG to be fixed to 1 as well. If you would estimate them they would not be identifiable with tree height and clock rate, so you want at least one of the parameters to be fixed (i.e. not estimated). You can leave the other rates to be estimated.
 
