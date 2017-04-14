@@ -34,13 +34,13 @@ To analyse the results of a BEAST run with bModelTest, you can start Tracer and 
 
 * BMT_Rates.1 to 6 are the rates used to build up the rate matrix. If only low parameter models are samples, the higher rates will be sampled very infrequently, and you should expect low ESSs for them. Correlation between pairs of rates should be low.
 
-* BM_gammaShape is the gamma shape parameter as it is being sampled. For parts of the chain that gamma rate heterogeneity is switched off, the parameter will not be sampled, and the trace will show periods where the parameter is stuck.
+* BMT_gammaShape is the gamma shape parameter as it is being sampled. For parts of the chain that gamma rate heterogeneity is switched off, the parameter will not be sampled, and the trace will show periods where the parameter is stuck.
 
 * hasGammaRates indicates whether gamma rate heterogeneity it used (1) or not used (0). The mean can be interpreted as the proportion of time that gamma rate heterogeneity is switched on.
 
 * ActiveGammaShape is the gamma shape parameter when it is sampled, but it is zero when it it not sampled. To get the estimate of the mean of the shape parameter, divide the mean ActiveGammaShape by the mean of hasGammaRates.
 
-* BMT_ProportionInvariant, hasInvariantSites and ActivePropInvariant are the value for proportion invariant similar to BMG_gammaShape, hasGammaRates and ActiveGammaShape respectively.
+* BMT_ProportionInvariant, hasInvariantSites and ActivePropInvariant are the value for proportion invariable similar to BMT_gammaShape, hasGammaRates and ActiveGammaShape respectively.
 
 * hasEqualFreqs indicates whether equal frequencies are used and the mean can be interpreted as the proportion of time that equal frequencies is used.
 
