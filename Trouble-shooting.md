@@ -1,5 +1,17 @@
 ## Trouble shooting
 
+### bModelTestAnalyser does not start (OSX)
+
+This may be due to JAVA 8 not being the default JAVA version. You can test this by opening a terminal and type
+
+    java -version
+
+which should report something like
+
+    java version "1.8.0_73"
+
+To fix this, you should install the Java JDK from Oracle, not just the JAVA JRE. You can download it from http://www.oracle.com/technetwork/java/javase/downloads/index.html.
+
 ### The bModelTestAnalyser graphic does not show in the browser
 
 ## Chrome is not supported
