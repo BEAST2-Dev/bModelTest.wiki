@@ -12,19 +12,43 @@ which should report something like
 
 To fix this, you should install the Java JDK from Oracle, not just the JAVA JRE. You can download it from http://www.oracle.com/technetwork/java/javase/downloads/index.html.
 
-### The bModelTestAnalyser graphic does not show in the browser
+## The bModelTestAnalyser graphic does not show in the browser
 
-## Chrome is not supported
+### Chrome is not supported
 
 If you have Chrome as your browser, you can uncheck the "Use Browser for Visualisation" flag in the bModelTestAnalyser dialog and a stand alone window pops up with the graphic.
 
-## Still not working...
+### Still not working...
 
 On Ubuntu, make sure JavaFX is installed:
 
     sudo apt-get install openjfx
 
-### Low ESSs in Tracer (general)
+Make sure a recent Java 8 version is installed, available from [JDK download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
+Note that on slow computers it may take a while for the image to show up.
+
+### Still not working...
+
+If you are not allergic to command line intercases, an alternative is to use the program dotty (from [www.graphviz.org](http://www.graphviz.org/)). BModelAnalalyser writes one or more files (depending on how many partitions use bModelTest) in the bModelTest package directory in the js sub-directory. You can find the file
+
+
+    \Users\yourname\BEAST\2.4\bModelTest\js\bModelTest<number>.dot on Windows
+    ~/Library/Application Support/BEAST/2.4/bModelTest/js/bModelTest<number>.dot on Mac
+    ~/.beast/2.4/bModelTest/js/bModelTest<number>.dot on Linux
+
+where &lt;number> is an integer number, depending on how many models you have. 
+
+You can run for say model 1
+
+    dot -T pdf /path/to/bModelTest1.dot > bModelTest1.pdf
+
+to create a pdf file with the image.
+
+
+## Low ESSs in Tracer 
+
+### In general...
 
 When you see low ESSs in Tracer usually this means you need to run the analysis longer. However, with bModelTest some parameters are not sampled very often, for example when there is a lot of support for HKY and almost nothing for GTR the sixth rate parameter is hardly ever sampled and ESSs will be low and may require excessively long MCMC runs to get ESSs of 200 or over.
 
