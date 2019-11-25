@@ -70,5 +70,5 @@ For problems with low ESSs and setting up, see [the trouble shooting page](https
 If you have questions, please use the BEAST users mailing list ([in google groups](https://groups.google.com/forum/#!forum/beast-users) or [mark mail](http://markmail.org/search/?q=beast#query:beast%20list%3Acom.googlegroups.beast-users+page:1+state:facets)).
 
 A more detailed description of the method can be found in Remco Bouckaert and Alexei Drummong. "bModelTest: Bayesian phylogenetic site model averaging and model comparison", BioArxiv, 2015.
-http://www.biorxiv.org/content/early/2015/06/11/020792
+https://www.biorxiv.org/content/10.1101/020792v3
 
